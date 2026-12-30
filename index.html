@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pull-ups</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pull-ups">
+<meta name="theme-color" content="#123c36">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAL4UlEQVR4AeydC3RNVxrHcxMLg9TUO6VTzwQZLaFKpqpZRBvt0hU0IplWRcwgxqQNkVIMQaNhxqNBK0QHEe9Ox6vI8hiNjFkl6EQkHmGohpEijVGVZPbqbbmRe+45+5x9ztnn7L911nXuPt/+9vf9/z/XJWff693o+Z44oIBbBby98AsKSCgAOCSEwbCXF+AABZIKAA5JaXABcIABSQUAh6Q0uAA4VDAgyhTAIYrTKvoEHCpEE2UK4BDFaRV9Ag4VookyBXCI4rSKPgGHCtFEmQI4RHFaRZ9M4VCxPqZwrADg4Ngcs0sDHGY7wPH6gINjc8wuDXCY7QDH6wMOjs0xuzTAYbYDHK8POMw2h+P1AQfH5phdGuAw2wGO1wccHJtjdmmAw2wHOF4fcHBsjtmlAQ6zHeB4fcDBsTlml8YvHGYrg/WxVxYMSCuAVw5pbYS/AjiER0BaAMAhrY3wVwCH8AhICwA4pLUR/grgsBUCbJsBHGz1tFU2wGErO9k2wxKOQR0cC/t774/yyR9dC4fBChDZifjEAoZ8sIHDr4HXijDvlBd9BrTxbl7fwbA+pFKoAJGdiE8sIEYQOxTO8hzGBo7UEJ/ftGKTynO5uCqrADHigxAf2TAlAQwcDfd3BLXAq4UStQ2K6d7CQUzRvhgDOMLaggztRjDOwMQUBnB0bMw/HIyl5z8dE1MYwMG/UqhQnQIM4Ci4UaVubczSTwEmpjCAY8NpwKGfyyozMzGFARzZF6sO/6dSZROYpoMC2cWVxBTtiRnAQYp4/0jlvQq8fhAlzD/Kf6iancPmzyobOC7c8uq6qiLpQMWeC5Ul5aDEBESI7ER8YsGzqytKytkUwAYOZy2fFVXF76sMyazovOI+DoMVILIT8YkFTi9YPOLucyYq2jQJy1cOm0okbluAQ1zvZTsHHLISiRsAOMT1XrZzTuFo26pVxMth5GjTspVsD7IB4mSTlYIqgDs4unbs9OnitP0Za1ITEslxYPUa8pQMUnX1IJhMJNNFyPagZYYnfMHR7UcyunXq7NoheUoM7h74a9dBJed6ZXNZm5PaXCpiecoRHHVr11k2babD4ebuEIfDsShpClXf4mSjkoUqmCM4uvgH+DVrKlX9ky38gqq/okhFOsfFyebsV49HjuAIaNPac4cd27bzHOB6VZxsrl2zPecIjqaPN/LcW/PGjT0HuF4VJ5tr12zPOYKDbWPIpl0BwKFdQ9tmABy2tVZ7Yyzh0F4NMnClAODgyg6+igEcfPnBVTWAgys7+CoGcPDlh2w1HZ5qPSxs4OsDXiL/ZSwbrDEAcGgU0KDp9erWjQkfcvCTtfvSMz54Z9L8SUmH12QunzHzsfr19asAcOinLZvMLZs1nz427l8bt8wYN771Ey1dk4Y9/8Le9NV+TSR/IOUarOIccKgQjeUUD7mCuwalz5qTsy5r1OChDX5Rz21kiyZNVibPdXtJ+yDg0K4h+wzBXbvt/mjF+tQFob2DZbMHtm/fxd9fNkxFAOBQIZruU3p2ebpT2/bKl+lBfyeUkuSAQ4lKgsYADjsYf/x0vh5tAA49VDU054kzBXkFBXosCTj0UNVTzjYtW3UPDPQUQXOt7E55fMocmhkUsYCDQiyNoX2Cuq9Kfn9/xl/7BPXQmMo5nbxmvDR61PnLl51PmT9yCwfzTk1LWKd27ciBr+xdsWrtvPn9evVyONzcXk9b3BfHj42aPnXQ+LFXrpXQzlUeDziUa0Ud2bTR44kxsbmZG+e9PdG/dRvq+TUm3L33fdbunf1jR0YlJuw7klPjOuMBwMFYUGe6zu3aLZ4yNTdzU9zw6EYNGzoHtTyW3LgxP2Plc5ERkxekFl0s1pJK+VzAoVwr+UgfH59X+4ZsW5S2a3n6ayH9a/kw+AzyE2fOxKfMDY4etiRz7c2y2/JFsIsAHGy0bNjAd+yw4V+sWZ/23vSgztW2c6peYMfBA4Pj/zBo/Jht2XvvV1SozqN6IuBQLV21iSPDByfF/s6vKZsfkO48dLB31LBxs2d++e+vqi1j7BPAYazeylYrvFj89fVrymJ1jAIcOopreGrGCwIOxoLaKR3gsJObjHsBHDKCDg0dsD3to/g3RsjEKb587HR+7sk8xeFmBgIO9+r/0vexCdFvHM3avCDxXSb3Wf1w//7f9u8LGxMbPiEu98QJ96tyNgo4HjWkw1Ot5yVM+mfWxoS3Yqg+9OHRRD8/L71168PMtb2jIybMnZN/7tzPwxb4HXA8NKl/7+D1qQv2pWdEvjywbu06Dy+oPSssvjD5L/N7RUWkZqy8Xvqt2jSmzQMcXg+2hKycNSe4a5B2K6qqqrJzc6MnTwwdHZO1c8f39+5pz2lKBtvCQRx6KKi7MxLQslnzaWPGHc3aXHNLiLsZ8mPf/e/O6k+3vjAiOmbau4ePfSk/ge8I28LhcMjcNhETPiRnXVbskNd9WWwau1zyTfLypb0iI2akLbl09SrfpiutzrZwyArQ0NdXNkZ5wOY9n6dv2VR2h9HX4ChfWM9IceHQU1Wb5AYcNjFSjzYAhx6q2iSnDeHwrVefvM0cEjqAoUUlN24wzGaVVLaC41d+frPGT8jN2kj+gcrks03KysvJ28zg6Mj1O7dbxVFmdXrZ5QsAnVtCDn2ybsRr4VKfVkClWvHXV/60dEnPyKHkH6hX9Lz9n6oqg4Ot/cqh35aQviN+m7Ft6527dw32g6vlrAqH1beEcAWBVDHWg8MeW0Kk/OBq3EpwdA8M3LaY5ZaQU4WF8SlzyRsL47eEcAWBVDFWgqNPUA+q7+OR6tk5Tt5SvBr3+23Ze51P8VhTASvBUbN6LSO3vivTMl2EueLCodpdcSYCDnG8pu6UFzieaNqsG833+1E3ign0CpgPR4/ALkvfm3Ekc0PfHs/S1+9mxvXS0pT0jzft+dzNNQzRKGAaHLV8fML7hf49bfmWhYtf6fsiTc2Sscfy8+Nmz3ouKmLZhvVXSr6RjMMFZQqYAIdzS0jOug0Lk6Y87R+grE5PUQ+3hPwxbvvB/RVmfFqBp/ose81QOLAlxFqcGAQHtoRYCwtntQzhcCZ89PHJFn6ffbgMW0Ie1cUKz/WFg/w9svvj9GcCOjKRIjs3N2Tkm/bYEsJEEL2T6AiHt7f3oqSpTG69capwqujMhSuXned4NEABHeF4JiAgsD3F90IY0C2WoFJARzg6t+tAVQqCeVNARziqqqp46xb1UCmgIxwnCym+56HoYvHRUyepSkew3groCMdXRUVnL12UbWDHwQPDJyX0jx2Zk3dcNth2AVw3pCMcpO/xc5KlPnr3wZaQcbNn5uQdI8E4eFNAXzhOnz8XNiY290S1z0fDlhDeIJCqR184yKqFxcXDJr7d582oxD+nkoP89YEtIUQWSxy6w+FU4dLVqxt27SQHeePpHMEj/woYBAf/QqDCmgoAjpqaYOQnBQDHT0Lgt5oK8ApHzUoxYrgCgMNwya2zIOCwjleGVwo4DJfcOgtyBMe10lLPulF9MJc42TyLpuUqR3CcPnvWcyf554o8B7heFSeba9dszzmCI6+woODCean2ThWeySuguAdAnGxSimkf5wiOysrKianz3N4iRAbfSU2h6lacbA9lYX3GERyktVNFhVGJCf/9ttpXk5B3D2SQ/ACPBFAd4mSjkkV5MF9wkLpz8o73i31rzKwZycuXJi9bSk5CNdwHJE42Ih3zgzs4SIc3b9/e9Y9D6Vs2pW/dRE5ult0mg6oPcbKplkhqIo9wSNWKcYMVABwGC26l5QCHldwyuFbAYbDgVlpOCDisZAhPtQIOntzgrBbAwZkhPJUDOHhyg7NaAAdnhvBUDuDgyQ3OagEcnBnCUzmAgyc3eKqF1AI4iAg43CsAONzrglGiAOAgIuBwrwDgcK8LRokCgIOIgMO9AoDDvS4YJQoADiICDvcKAA73ukiPCnQFcAhkNm2rgINWMYHiAYdAZtO2CjhoFRMoHnAIZDZtq4CDVjGB4gGHQGbTtsoODtqVEc+9AoCDe4vMKxBwmKc99ysDDu4tMq9AwGGe9tyvDDi4t8i8Av8PAAD//9oY/5gAAAAGSURBVAMANDjYhEBnuJ4AAAAASUVORK5CYII=">
+<style>
+:root{color-scheme:light;--pine:#123c36;--you:#17806d;--behind:#c2571a;--proj:#7a4fb5;--bg:#e9efed;--panel:#fff;--ink:#14302c;--soft:#50655f;--line:#cbd7d3;--chalk:#f3f7f5;
+  --round:ui-rounded,"SF Pro Rounded","Nunito",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font:17px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom));-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+:focus-visible{outline:3px solid #e8a13a;outline-offset:2px}
+.wrap{max-width:520px;margin:0 auto;padding:0 18px}
+h1,h2,.num{font-family:var(--round);letter-spacing:-.01em}
+h1{font-size:25px;padding-top:calc(18px + env(safe-area-inset-top))}
+h2{font-size:20px;line-height:1.25}
+.soft{color:var(--soft)}.small{font-size:15px}
+.hero{background:var(--pine);color:var(--chalk);padding:calc(10px + env(safe-area-inset-top)) 0 26px}
+.dates{display:flex;justify-content:space-between;align-items:center}
+.dates button{width:48px;height:48px;font:600 28px var(--round);color:var(--chalk)}
+.dates button:disabled{opacity:.3}
+.dates h1{padding:0;font-size:20px;text-align:center}
+.total{display:block;margin:8px auto 0;color:var(--chalk);font:700 104px/1 var(--round);letter-spacing:-.03em;min-width:120px;font-variant-numeric:tabular-nums}
+.total+p{text-align:center;opacity:.85}
+.add{display:grid;grid-template-columns:1fr 84px;gap:10px;margin-top:20px}
+.add input{height:68px;width:100%;border:0;border-radius:12px;background:var(--chalk);color:var(--ink);text-align:center;font:700 32px var(--round)}
+.add input::placeholder{color:#5f756f;font-size:20px;font-weight:500}
+.add button{height:68px;border-radius:12px;background:#e8a13a;color:var(--pine);font:700 38px/1 var(--round)}
+.add button:active{transform:translateY(2px)}
+.note{display:block;max-width:100%;min-height:44px;margin:6px auto -14px;padding:4px 8px;color:var(--chalk);opacity:.85;font-size:16px;overflow-wrap:anywhere}
+.read{overflow-wrap:anywhere}
+.read b{color:var(--ink);font-weight:600}
+.err{min-height:0;margin-top:8px;text-align:center;font-weight:600}
+.barwrap{margin-top:26px}
+.barwrap h2{display:flex;justify-content:space-between;align-items:baseline}
+.goalbtn{font:400 16px system-ui,-apple-system,sans-serif;color:var(--soft)}
+.panel{background:var(--panel);border-radius:12px;padding:16px;margin-top:18px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:system-ui,-apple-system,sans-serif;fill:var(--soft);font-size:12px}
+.read{min-height:24px;margin-top:8px;font-size:15px;color:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.two .num{display:block;font-size:30px;font-weight:700;line-height:1.2}
+dl{display:grid;grid-template-columns:1fr auto;margin-top:6px}
+dt,dd{padding:11px 0;border-top:1px solid var(--line)}
+dd{padding-left:12px;text-align:right;font-weight:600}
+dd span{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.plain{min-height:44px;padding:0;color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+.foot{display:flex;gap:24px;justify-content:center;margin-top:20px}
+.ex{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.ex::-webkit-scrollbar{display:none}
+.ex button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid currentColor;font-weight:600}
+.ex button[aria-pressed=true]{background:#e8a13a;border-color:#e8a13a;color:var(--pine)}
+.top{padding-top:calc(10px + env(safe-area-inset-top))}
+.top h1{padding-top:6px}
+.del{color:#a83a1c!important}
+.txt{font:400 20px system-ui,-apple-system,sans-serif!important;text-align:left!important;padding:0 14px!important}
+.lab{display:block;margin-top:14px;font-weight:600}.lab+input{margin-top:6px}
+.pick{display:flex;gap:8px;margin-top:12px}
+.pick button{min-height:44px;padding:0 15px;border-radius:10px;background:var(--panel);font-weight:600}
+.pick button[aria-pressed=true]{background:var(--pine);color:#fff}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{flex:1;max-width:200px;min-height:60px;font:600 17px var(--round);color:var(--soft);border-top:4px solid transparent}
+nav button[aria-current=page]{color:var(--ink);border-top-color:#e8a13a}
+dialog{border:0;padding:20px 18px calc(20px + env(safe-area-inset-bottom));width:100%;max-width:520px;margin:auto auto 0;border-radius:18px 18px 0 0;color:var(--ink)}
+.date{font-size:19px!important;margin-top:6px!important}
+dialog::backdrop{background:rgba(18,60,54,.55)}
+dialog input,.big,.date{width:100%;height:60px;margin-top:12px;background:#fff;color:var(--ink);text-align:center;border:1px solid var(--line);border-radius:12px;font:700 30px var(--round)}
+.go{width:100%;min-height:58px;margin-top:14px;border-radius:12px;background:#e8a13a;color:var(--pine);font:700 20px var(--round)}
+.ghost{width:100%;min-height:48px;margin-top:8px;font-weight:600;color:var(--soft)}
+#party{max-width:none;width:100vw;height:100dvh;max-height:none;margin:0;border-radius:0;padding:0 24px calc(28px + env(safe-area-inset-bottom));background:var(--pine);color:var(--chalk);text-align:center}
+#party[open]{display:flex;flex-direction:column;align-items:center;justify-content:center}
+#party svg{height:min(150px,24dvh);width:auto;max-width:82vw;margin-bottom:26px}
+#party .num{font-size:min(96px,24vw);font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+#party h2{font-size:24px;margin-top:10px}
+#party p{opacity:.85;margin-top:6px;font-size:19px}
+#party .go{max-width:320px;margin-top:36px}
+#party .ghost{max-width:320px;color:var(--chalk)}
+.stroke{stroke-dasharray:1;stroke-dashoffset:0}
+@media (prefers-reduced-motion:no-preference){.stroke{animation:draw .22s ease-out backwards}@keyframes draw{from{stroke-dashoffset:1}}#party.done .num{animation:pop .5s ease-out 1.5s}@keyframes pop{40%{transform:scale(1.14)}}}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.seg button{min-height:46px;border-radius:10px;border:1px solid var(--line);font-weight:600}
+.seg button[aria-pressed=true]{background:var(--pine);color:#fff;border-color:var(--pine)}
+.months{display:flex;justify-content:space-between;align-items:center;font-weight:600}
+.months button{width:48px;height:46px;font:600 26px var(--round)}
+.months button:disabled{opacity:.25}
+#shot{display:block;margin:6px auto 0;height:min(46dvh,430px);width:auto;border-radius:10px}
+#toast{position:fixed;left:12px;right:12px;bottom:calc(74px + env(safe-area-inset-bottom));max-width:496px;margin:auto;background:var(--ink);color:#fff;border-radius:12px;padding:8px 16px;min-height:58px;display:flex;gap:14px;align-items:center;justify-content:space-between;z-index:9}
+#toast[hidden]{display:none}
+#toast button{min-height:44px;font-weight:700;color:#f0b557;padding:0 6px}
+.banner{background:#e8a13a;color:var(--pine);text-align:center;font-weight:600;padding:8px}
+</style>
+</head>
+<body>
+<div id="banner"></div><main id="app"></main>
+<nav id="nav" aria-label="Main"></nav>
+<dialog id="dlg"></dialog>
+<dialog id="party"></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+"use strict";
+/* Each person sets their own goal in the app. DEFAULT_GOAL is only used if someone logs without one.
+   Reps before FIRST_YEAR are kept but not counted. */
+const DEFAULT_GOAL = 10000;
+const FIRST_YEAR = 2027;
+/* The name your data is stored under on the phone. Never change it once you start logging. */
+const KEY = "pullups-v1";
+
+/* Data: {days:{"2027-01-01":28}, best:[{date,n}], goals:{2027:{n:10000,start:"2027-01-01"}}, notes:{"2027-01-01":"text"}} */
+let demo=false, saveFailed=false, tab="today", sel=null, year=null;
+/* The first exercise sits at the top level, exactly as in earlier versions. Any others are in "more", each with the same shape. */
+const clean=(d,id="1")=>({id:d&&d.id||id,name:d&&d.name||"Pull-ups",days:d&&d.days||{},best:d&&d.best||[],goals:d&&d.goals||{},notes:d&&d.notes||{}});
+const unpack=d=>({list:[clean(d),...(d&&Array.isArray(d.more)?d.more:[]).map((x,i)=>clean(x,"m"+i))],cur:d&&d.cur||"1"});
+const pack=()=>JSON.stringify({...root.list[0],more:root.list.slice(1),cur:root.cur});
+function load(){ try{ return unpack(JSON.parse(localStorage.getItem(KEY))); }catch(e){ return unpack(); } }
+let root, db;                                  /* db is the exercise on screen */
+function use(R){ root=R; db=root.list.find(x=>x.id===root.cur)||root.list[0]; root.cur=db.id; }
+use(load());
+function save(){ if(demo) return; try{ localStorage.setItem(KEY,pack()); saveFailed=false; }catch(e){ saveFailed=true; } }
+/* Read the latest saved copy before each change, so two open windows can't overwrite each other. */
+function fresh(){ if(demo||saveFailed) return; const c=root.cur, R=load(); if(R.list.some(x=>x.id===c)) R.cur=c; use(R); }
+function change(fn){ fresh(); const old=pack(); fn(); save(); render(true); return ()=>{ use(unpack(JSON.parse(old))); save(); render(true); }; }
+
+const $=s=>document.querySelector(s);
+const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const parse=s=>{ const [y,m,d]=s.split("-").map(Number); return new Date(y,m-1,d); };
+const today=()=>demo?"2027-06-15":iso(new Date());
+const add=(s,n)=>{ const d=parse(s); d.setDate(d.getDate()+n); return iso(d); };
+const monday=s=>add(s,-((parse(s).getDay()+6)%7));
+const diff=(a,b)=>Math.round((Date.UTC(...ymd(b))-Date.UTC(...ymd(a)))/864e5), ymd=s=>{ const [y,m,d]=s.split("-").map(Number); return [y,m-1,d]; };
+const sum=a=>a.reduce((x,y)=>x+y,0);
+const fmt=(n,dp=0)=>Number(n).toLocaleString("en-US",{maximumFractionDigits:dp});
+const day=(s,o={month:"short",day:"numeric"})=>parse(s).toLocaleDateString("en-US",o);
+const N=y=>diff(y+"-01-01",(y+1)+"-01-01");
+const low=()=>db.name[0].toLowerCase()+db.name.slice(1);
+const unit=n=>n===1&&/[^s]s$/.test(db.name)?low().slice(0,-1):low();
+const got=s=>db.days[s]||0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* A new year starts with the previous year's target until it is changed. */
+function goalOf(y){ const g=db.goals[y]; if(g) return g; let n=DEFAULT_GOAL; for(let k=y-1;k>=FIRST_YEAR;k--) if(db.goals[k]){ n=db.goals[k].n; break; } return {n,start:y+"-01-01"}; }
+const yearNow=()=>Math.max(FIRST_YEAR,parse(today()).getFullYear());
+
+/* Everything the charts need for one year. Pace is the total due by the end of each day. */
+function stats(y){
+  const s=y+"-01-01", n=N(y), t=today(), started=t>=s, past=t>y+"-12-31";
+  const k=!started?0:past?n:diff(s,t)+1;              /* day number of today, 1 = Jan 1 */
+  const cum=[0]; for(let i=0;i<k;i++) cum.push(cum[i]+got(add(s,i)));
+  const total=cum[k], {n:goal,start}=goalOf(y), a=diff(s,start), P=i=>goal*Math.max(0,i-a)/(n-a), pace=P(k);  /* a = days before the start date */
+  const shown=k&&!past&&!got(t)?k-1:k;                /* today joins the charts once it has reps */
+  const span=Math.min(28,shown-a), rate=span>=7?(cum[shown]-cum[shown-span])/span:null;
+  const left=n-shown, before=cum[Math.max(0,past?k:k-1)], need=past||!started?null:Math.max(0,goal-before)/(n-Math.max(k,a+1)+1);
+  const end=rate===null?null:cum[shown]+rate*left;
+  let hit=cum.findIndex(v=>v>=goal), finish=null;
+  if(hit>0) finish=add(s,hit-1); else if(rate) { const d=Math.ceil((goal-cum[shown])/rate); finish=add(s,shown-1+d); }
+  return {y,s,n,k,goal,start,a,P,span,cum,total,pace,shown,rate,left,need,end,hit,finish,started,past};
+}
+function gapText(g){ g=Math.round(g); return g===0?"On pace":g>0?`${fmt(g)} ahead of pace`:`${fmt(-g)} to go to be on pace`; }
+
+/* ---------- charts ---------- */
+const MON="JFMAMJJASOND".split("");
+function yearBar(st){
+  const f=Math.min(1,st.total/st.goal)*336, p=Math.min(1,st.pace/st.goal)*336;
+  return `<svg viewBox="0 0 340 40" role="img" aria-label="${fmt(st.total)} of ${fmt(st.goal)}, pace ${fmt(st.pace)}"><rect x="2" y="6" width="336" height="16" rx="8" fill="#fff" stroke="var(--line)"/>${f>0?`<rect x="2" y="6" width="${Math.max(16,f)}" height="16" rx="8" fill="var(--you)"/>`:""}${st.k?`<rect x="${1+p}" y="1" width="3" height="26" rx="1.5" fill="var(--ink)"/><text x="${Math.min(318,Math.max(16,p+2))}" y="39" text-anchor="middle">Pace</text>`:""}</svg>`;
+}
+const YC={L:38,W:290,B:190,H:172};
+function yearScale(st){ const top=Math.max(st.goal,st.total,Math.min(st.goal*4,st.past?0:st.end||0)); return {top,X:i=>YC.L+YC.W*i/st.n,Y:v=>YC.B-YC.H*v/top}; }
+const lastYear=st=>st.y-1>=FIRST_YEAR&&Object.keys(db.days).some(d=>d.startsWith(st.y-1+"-"))?stats(st.y-1):null;
+/* The lines alone, so the magnifier can redraw them at a larger scale. */
+function yearLines(st,X,Y,prev){
+  const path=a=>a.map((v,i)=>X(i).toFixed(1)+","+Y(v).toFixed(1)).join(" "); let o="";
+  if(prev) o+=`<polyline points="${path(prev.cum.slice(0,st.n+1))}" fill="none" stroke="#a9bbb5" stroke-width="2"/>`;
+  o+=`<line x1="${X(st.a)}" y1="${Y(0)}" x2="${X(st.n)}" y2="${Y(st.goal)}" stroke="var(--ink)" stroke-width="1.6"/>`;
+  if(st.end!==null&&!st.past&&st.left) o+=`<line x1="${X(st.shown)}" y1="${Y(st.cum[st.shown])}" x2="${X(st.n)}" y2="${Y(st.end)}" stroke="var(--proj)" stroke-width="2.6" stroke-dasharray="7 5"/>`;
+  if(st.shown) o+=`<polyline points="${path(st.cum.slice(0,st.shown+1))}" fill="none" stroke="var(--you)" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>`;
+  return o;
+}
+function yearChart(st){
+  const {X,Y,top}=yearScale(st), {L,W}=YC, prev=lastYear(st), gs=st.goal*(top<=st.goal*1.5?.25:top<=st.goal*2.5?.5:1); let o="";
+  for(let v=0;v<=top+1e-6;v+=gs) o+=`<line x1="${L}" x2="${L+W}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width=".8"/><text x="${L-5}" y="${Y(v)+4}" text-anchor="end">${st.goal>=10000&&v?fmt(v/1000,2)+"k":fmt(v)}</text>`;
+  for(let m=0;m<12;m++){ const a=diff(st.s,iso(new Date(st.y,m,1))), b=m<11?diff(st.s,iso(new Date(st.y,m+1,1))):st.n; o+=`<text x="${X((a+b)/2)}" y="206" text-anchor="middle">${MON[m]}</text>`; }
+  o+=`<clipPath id="yc"><rect x="0" y="0" width="340" height="${YC.B+4}"/></clipPath><g clip-path="url(#yc)">${yearLines(st,X,Y,prev)}</g>`;
+  if(st.shown) o+=`<circle cx="${X(st.shown)}" cy="${Y(st.cum[st.shown])}" r="5.5" fill="var(--you)" stroke="#fff" stroke-width="2"/>`;
+  const key=[["var(--you)",3.8,"","You"],["var(--ink)",1.6,"","Pace"]]; if(st.end!==null&&!st.past) key.push(["var(--proj)",2.6,"6 4","Projection"]); if(prev) key.push(["#a9bbb5",2,"",String(st.y-1)]);
+  return `<svg id="ychart" viewBox="0 0 340 212" style="touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:crosshair" role="img" aria-label="Running total against pace">${o}<rect x="${L-6}" y="0" width="${W+12}" height="210" fill="transparent"/><g id="lens" pointer-events="none"></g></svg><p class="small soft" style="display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:6px">${key.map(([c,w,d,n])=>`<span><svg viewBox="0 0 24 8" style="display:inline-block;width:24px;height:8px;margin-right:6px;vertical-align:middle"><line x1="1" x2="23" y1="4" y2="4" stroke="${c}" stroke-width="${w}" stroke-dasharray="${d}"/></svg>${n}</span>`).join("")}</p>`;
+}
+/* Magnifier: follows a finger or the mouse and enlarges the gap between your line and the pace line. */
+function wireLens(st){
+  const svg=$("#ychart"); if(!svg) return; const {X,Y}=yearScale(st), prev=lastYear(st), g=$("#lens"), read=$("#r-year"), R=54, rest=read.textContent;
+  const show=ev=>{
+    const m=svg.getScreenCTM(); if(!m) return; const x=(ev.clientX-m.e)/m.a, i=Math.max(1,Math.min(st.n,Math.round((x-YC.L)/YC.W*st.n)));
+    const past=i<=st.shown, v=past?st.cum[i]:st.end!==null&&!st.past?st.cum[st.shown]+st.rate*(i-st.shown):null, p=st.P(i), gap=v===null?0:v-p;
+    const px=X(i), py=Y(p+gap/2), gp=Math.abs(Y(v===null?p:v)-Y(p)), z=Math.max(1.6,Math.min(st.shown<45?20:9,48/Math.max(gp,.01)));
+    const cx=px>175?px-88:px+88, cy=Math.max(R+2,Math.min(YC.B-R+6,py-34)), LX=k=>cx+(X(k)-px)*z, LY=q=>cy-9+(Y(q)-py)*z;
+    let o=`<line x1="${px}" y1="${py}" x2="${cx}" y2="${cy}" stroke="var(--ink)" stroke-width="1" opacity=".5"/><circle cx="${px}" cy="${py}" r="${R/z}" fill="none" stroke="var(--ink)" stroke-width="1.4"/><clipPath id="lc"><circle cx="${cx}" cy="${cy}" r="${R}"/></clipPath><circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff"/><g clip-path="url(#lc)">${yearLines(st,LX,LY,prev)}`;
+    if(z>4) for(let k=Math.max(1,i-12);k<=Math.min(st.shown,i+12);k++) o+=`<circle cx="${LX(k)}" cy="${LY(st.cum[k])}" r="3" fill="var(--you)" stroke="#fff"/>`;
+    if(v!==null){ const c=past?gap>=0?"var(--you)":"var(--behind)":"var(--proj)", up=cy+R-11;
+      o+=`<line x1="${cx}" x2="${cx}" y1="${LY(v)}" y2="${LY(p)}" stroke="${c}" stroke-width="2"/><rect x="${cx-34}" y="${up-13}" width="68" height="18" rx="9" fill="#fff" opacity=".92"/><text x="${cx}" y="${up}" text-anchor="middle" style="fill:var(--ink);font-weight:700;font-size:13px">${Math.round(gap)>0?"+":Math.round(gap)<0?"−":""}${fmt(Math.abs(Math.round(gap)))}</text>`; }
+    g.innerHTML=o+`</g><circle cx="${cx}" cy="${cy}" r="${R}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`;
+    read.textContent=v===null?`Pace of ${fmt(p)} on ${day(add(st.s,i-1))}`:`${fmt(v)} ${past?"":"projected "}on ${day(add(st.s,i-1))}, pace ${fmt(p)}`;
+  };
+  const hide=()=>{ g.innerHTML=""; read.textContent=rest; };
+  svg.addEventListener("pointerdown",ev=>{ if(ev.pointerType!=="mouse"&&svg.setPointerCapture) try{ svg.setPointerCapture(ev.pointerId); }catch(e){} show(ev); });
+  svg.addEventListener("pointermove",ev=>{ if(ev.pointerType==="mouse"||ev.buttons||ev.pressure) show(ev); });
+  svg.addEventListener("pointerup",ev=>{ if(ev.pointerType!=="mouse") hide(); });
+  svg.addEventListener("pointercancel",hide); svg.addEventListener("pointerleave",hide);
+}
+function weekChart(){
+  const g=stats(yearNow()), s=add(monday(today()),-77), goal=g.goal*7/(g.n-g.a), w=[...Array(12)].map((_,i)=>{ const a=add(s,7*i); let v=0; for(let d=0;d<7;d++) v+=got(add(a,d)); return {a,v}; });
+  const top=Math.max(1,goal*1.15,...w.map(x=>x.v)), Y=v=>140-122*v/top; let o=`<line x1="34" x2="334" y1="140.5" y2="140.5" stroke="#a9bbb5"/>`;
+  w.forEach((x,i)=>{ const X=36+i*25; if(x.v){ const h=Math.max(4,140-Y(x.v)); o+=`<path d="M${X+3} 140v${-(h-4)}q0 -4 4 -4h11q4 0 4 4v${h-4}z" fill="var(--you)"/>`; }
+    if(i%3===2) o+=`<text x="${X+12}" y="158" text-anchor="middle">${day(x.a)}</text>`; o+=`<rect x="${X}" y="8" width="25" height="136" fill="transparent" data-read="r-week" data-txt="${x.v?fmt(x.v):"No"} ${esc(unit(x.v))}, week of ${day(x.a)}"/>`; });
+  o+=`<line x1="34" x2="334" y1="${Y(goal)}" y2="${Y(goal)}" stroke="var(--ink)" stroke-width="1.6" pointer-events="none"/><text x="29" y="${Y(goal)+4}" text-anchor="end">${fmt(goal,goal<10?1:0)}</text>`;
+  return `<svg viewBox="0 0 340 162" role="img" aria-label="${esc(db.name)} per week, last 12 weeks, against ${fmt(goal)} a week">${o}</svg>`;
+}
+function calendar(y){
+  const g=stats(y), q=g.goal/(g.n-g.a), c=8.6, shade=v=>!v?"#e3eae7":v<q/2?"#b9ded3":v<q?"#6fbda9":v<q*2?"#2a8f7a":"#0f4f43";  /* shades follow the daily pace */ let o="";
+  for(let m=0;m<12;m++){ const n=new Date(y,m+1,0).getDate(), Yy=2+m*13; let t=0;
+    o+=`<text x="0" y="${Yy+9}">${new Date(y,m,1).toLocaleDateString("en-US",{month:"short"})}</text>`;
+    for(let d=1;d<=n;d++){ const k=iso(new Date(y,m,d)), v=got(k), f=k>today(); t+=v; o+=`<rect x="${29+(d-1)*c}" y="${Yy}" width="7.4" height="11" rx="1.5" fill="${f?"none":shade(v)}" ${f?'stroke="#dbe4e1" stroke-width=".7"':""}/>`; if(db.notes[k]) o+=`<circle cx="${29+(d-1)*c+3.7}" cy="${Yy+5.5}" r="1.9" fill="#e8a13a" stroke="#fff" stroke-width=".7"/>`; }
+    if(t) o+=`<text x="340" y="${Yy+9}" text-anchor="end" style="fill:var(--ink)">${fmt(t)}</text>`; }
+  return `<svg id="cal" viewBox="0 0 340 160" style="touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer" role="img" aria-label="${esc(db.name)} on each day of ${y}, one row per month">${o}<rect x="26" y="0" width="274" height="158" fill="transparent"/><rect id="calpick" width="9.4" height="13" rx="2.5" fill="none" stroke="var(--ink)" stroke-width="1.6" pointer-events="none" visibility="hidden"/></svg>`;
+}
+
+function wireCal(y){
+  const svg=$("#cal"), mark=$("#calpick"), read=$("#r-cal"); if(!svg) return;
+  const pick=k=>{ const [,m,d]=k.split("-").map(Number); mark.setAttribute("x",29+(d-1)*8.6-1); mark.setAttribute("y",2+(m-1)*13-1); mark.setAttribute("visibility","visible");
+    const n=got(k); read.innerHTML=`<b>${n?fmt(n):"No"} ${esc(unit(n))}</b> on ${day(k,{weekday:"long",month:"short",day:"numeric"})}${db.notes[k]?`<br>${esc(db.notes[k])}`:""}`; };
+  const at=ev=>{ const c=svg.getScreenCTM(); if(!c) return; const m=Math.max(0,Math.min(11,Math.floor(((ev.clientY-c.f)/c.d-1)/13))), n=new Date(y,m+1,0).getDate(), d=Math.max(1,Math.min(n,Math.floor(((ev.clientX-c.e)/c.a-28.4)/8.6)+1)), k=iso(new Date(y,m,d)); if(k<=today()) pick(k); };
+  svg.addEventListener("pointerdown",at); svg.addEventListener("pointermove",ev=>{ if(ev.pointerType==="mouse"||ev.buttons||ev.pressure) at(ev); });
+  if(today()>=y+"-01-01") pick(today()>y+"-12-31"?y+"-12-31":today());
+}
+
+const switcher=()=>root.list.length<2?"":`<div class="ex" role="group" aria-label="Exercise">${root.list.map(x=>`<button data-ex="${esc(x.id)}" aria-pressed="${x===db}">${esc(x.name)}</button>`).join("")}</div>`;
+
+/* ---------- screens ---------- */
+const perDay=(n,y,start)=>{ const d=diff(start,(y+1)+"-01-01"), a=n/d; return `${fmt(a,a<10?1:0)} a day, or ${fmt(a*7,a<2?1:0)} a week`; };
+function goalFields(first){
+  const y=yearNow(), g=goalOf(y), begun=today()>y+"-01-01", start=first&&begun?today():g.start, n=first?"":g.n;
+  return `<input id="g" class="big" type="text" inputmode="numeric" autocomplete="off" aria-label="Goal for ${y}" value="${n}">${begun?`<label for="gs" style="display:block;margin-top:14px;font-weight:600">Start date</label><input id="gs" type="date" class="date" min="${y}-01-01" max="${today()}" value="${start}">`:""}<p class="soft" id="gd" style="margin-top:10px;min-height:24px;text-align:center"></p><p class="err" id="derr" role="alert"></p>`;
+}
+function goalRead(){ const y=yearNow(), t=$("#g").value.replace(/[,\s]/g,""), n=/^\d{1,6}$/.test(t)?+t:0, start=$("#gs")?$("#gs").value:goalOf(y).start; return {y,n,start,ok:n>0&&/^\d{4}-\d\d-\d\d$/.test(start)&&start>=y+"-01-01"&&(start<=today()||start===y+"-01-01")}; }
+const goalHint=()=>{ const g=goalRead(); $("#gd").textContent=g.ok?perDay(g.n,g.y,g.start):""; };
+const needsGoal=()=>!demo&&root.list.length===1&&!Object.keys(db.goals).length&&!Object.keys(db.days).length;
+function viewSetup(){ const y=yearNow(); return `<div class="hero" style="padding-bottom:36px"><div class="wrap"><h1 id="q">How many ${esc(low())} in ${y}?</h1></div></div><div class="wrap"><form data-form="goal" class="panel"><div id="other" hidden><label class="lab" for="nm" style="margin-top:0">Exercise</label><input id="nm" class="big txt" type="text" maxlength="30" autocomplete="off" value="${esc(db.name)}"><label class="lab" for="g">Goal for ${y}</label></div>${goalFields(true)}<button class="go">Start</button></form><div class="foot" style="flex-wrap:wrap"><button class="plain" data-act="other">Track a different exercise</button><button class="plain" data-act="restore">Restore from a backup</button></div><input type="file" id="file" accept=".csv,text/csv,text/plain" hidden></div>`; }
+function viewToday(){
+  const t=today(), d=sel||t, st=stats(yearNow()), wait=diff(t,st.s), counted=d>=FIRST_YEAR+"-01-01";
+  const name=d===t?"Today":d===add(t,-1)?"Yesterday":day(d,{weekday:"long"});
+  return `<div class="hero"><div class="wrap">${switcher()}<div class="dates"><button data-act="prev" aria-label="Previous day">‹</button><h1>${name}, ${day(d)}</h1><button data-act="next" aria-label="Next day" ${d===t?"disabled":""}>›</button></div>
+    <button class="total" data-act="fix" aria-label="${got(d)} ${esc(unit(got(d)))}. Change this total">${fmt(got(d))}</button><p>${esc(unit(got(d)))}${counted?"":`, before ${FIRST_YEAR} so not counted`}</p>
+    <form class="add" data-form="add"><input id="n" type="text" inputmode="numeric" enterkeyhint="done" autocomplete="off" aria-label="${esc(db.name)} to add"><button aria-label="Add">+</button></form><p class="err" id="err" role="alert"></p><button class="note" data-act="note">${db.notes[d]?esc(db.notes[d]):"Add a note"}</button></div></div>
+  <div class="wrap"><section class="barwrap"><h2>${fmt(st.total)}<button class="plain goalbtn" data-act="goal" aria-label="Goal ${fmt(st.goal)}. Change goal">of ${fmt(st.goal)}</button></h2><div style="margin-top:6px">${yearBar(st)}</div>
+    <p style="margin-top:8px">${st.hit>0?`Goal reached ${day(st.finish)}.`:!st.started?`Starts January 1, ${wait===1?"tomorrow":wait+" days from now"}.`:gapText(st.total-st.pace)+(d===t&&st.total<st.pace?" by tonight.":".")}</p></section></div>`;
+}
+function viewProgress(){
+  const ys=[...new Set([yearNow(),...Object.keys(db.days).map(d=>+d.slice(0,4))])].filter(y=>y>=FIRST_YEAR).sort(); if(!ys.includes(year)) year=yearNow();
+  const st=stats(year), E=Object.entries(db.days).filter(([d,v])=>v&&d.startsWith(year+"-")).sort(), best=a=>a.reduce((b,x)=>!b||x[1]>b[1]?x:b,null), grp=f=>{ const m={}; for(const [d,v] of E) m[f(d)]=(m[f(d)]||0)+v; return Object.entries(m); };
+  const pick=ys.length>1?`<div class="pick">${ys.map(y=>`<button data-year="${y}" aria-pressed="${y===year}">${y}</button>`).join("")}</div>`:"", bs=db.best.reduce((b,x)=>!b||x.n>b.n?x:b,null), rec=[];
+  if(E.length){ const a=best(E), w=best(grp(monday)), m=best(grp(d=>d.slice(0,7))); rec.push(["Best day",fmt(a[1]),day(a[0])],["Best week",fmt(w[1]),"Week of "+day(w[0])],["Best month",fmt(m[1]),day(m[0]+"-01",{month:"long"})],["Active days",fmt(E.length),`of ${fmt(Math.max(E.length,st.k-st.a))}`]); }
+  const fin=st.hit>0?["Reached "+fmt(st.goal),day(st.finish)]:null;
+  return `<div class="wrap top">${switcher()}<h1>${year}</h1>${pick}
+  <section class="panel"><h2>Total and pace</h2><div style="margin-top:12px">${yearChart(st)}</div><p class="read" id="r-year">${st.shown?`${fmt(st.cum[st.shown])} on ${day(add(st.s,st.shown-1))}, pace ${fmt(st.P(st.shown))}`:`Pace of ${fmt(st.goal)} on Dec 31`}</p></section>
+  ${fin?`<section class="panel"><h2>${fin[0]}</h2><p>${fin[1]}</p></section>`:st.past?"":`<section class="panel"><h2>Projections</h2>${st.rate===null?"":`<p class="soft small">Based on your last ${st.span} days</p>`}<div class="two">
+    <p><span class="num">${fmt(st.need===null?st.goal/(st.n-st.a):st.need,1)}</span><span class="soft small">a day needed ${st.started?"from today":"from January 1"}</span></p>
+    ${st.rate===null?`<p class="soft small">Your projection appears after a week.</p>`:`<p><span class="num">${fmt(st.rate,1)}</span><span class="soft small">a day on average</span></p><p><span class="num">${fmt(st.end)}</span><span class="soft small">on December 31 at that rate</span></p><p><span class="num">${st.finish?(st.finish.startsWith(year+"-")?day(st.finish):day(st.finish,{month:"short",year:"numeric"})):"None"}</span><span class="soft small">${fmt(st.goal)} at that rate</span></p>`}</div></section>`}
+  ${year===yearNow()?`<section class="panel"><h2>${esc(db.name)} per week</h2><div style="margin-top:8px">${weekChart()}</div><p class="read" id="r-week"></p></section>`:""}
+  <section class="panel"><h2>Daily heatmap</h2><div style="margin-top:12px">${calendar(year)}</div><p class="read" id="r-cal" style="min-height:46px"></p><button class="plain" data-act="share">Share as an image</button></section>
+  <section class="panel"><h2>Records</h2><dl>${rec.map(([a,b,c])=>`<dt>${a}</dt><dd>${b}<span>${c}</span></dd>`).join("")}<dt>Best set<br><button class="plain" data-act="best">${bs?"Update":"Add"}</button></dt><dd>${bs?`${fmt(bs.n)}<span>${day(bs.date,{month:"short",day:"numeric",year:"numeric"})}</span>`:""}</dd></dl></section>
+  <div class="foot"><button class="plain" data-act="addex">Add exercise</button><button class="plain" data-act="editex">Edit exercise</button></div><div class="foot" style="margin-top:4px"><button class="plain" data-act="backup">Back up</button><button class="plain" data-act="restore">Restore</button></div><input type="file" id="file" accept=".csv,text/csv,text/plain" hidden></div>`;
+}
+function render(keep){
+  const y=scrollY; if(sel&&sel>=today()) sel=null;
+  $("#banner").innerHTML=demo?`<div class="banner">Sample data</div>`:saveFailed?`<div class="banner">Entries are not being saved in this browser.</div>`:"";
+  if(needsGoal()){ $("#app").innerHTML=viewSetup(); $("#nav").style.display="none"; return; }
+  $("#nav").style.display="";
+  $("#app").innerHTML=tab==="today"?viewToday():viewProgress();
+  $("#nav").innerHTML=[["today","Today"],["progress","Progress"]].map(([k,n])=>`<button data-tab="${k}" ${k===tab?'aria-current="page"':""}>${n}</button>`).join("");
+  document.querySelectorAll(".read").forEach(p=>{ if(p.textContent) return; const a=document.querySelectorAll(`[data-read="${p.id}"]`); if(a.length) p.textContent=a[a.length-1].dataset.txt; });
+  if(tab==="progress"){ wireLens(stats(year)); wireCal(year); }
+  scrollTo(0,keep?y:0);
+}
+let tt; function toast(m,undo){ const t=$("#toast"); clearTimeout(tt); t.innerHTML=`<span></span>`; t.firstChild.textContent=m; if(undo){ const b=document.createElement("button"); b.textContent="Undo"; b.onclick=()=>{ undo(); t.hidden=true; }; t.append(b); } t.hidden=false; tt=setTimeout(()=>t.hidden=true,6000); }
+const whole=s=>/^\d{1,4}$/.test(s.trim())?Number(s):null;
+function ask(kind,title,val){ $("#dlg").innerHTML=`<form data-form="${kind}"><h2>${title}</h2><input id="v" type="text" inputmode="numeric" autocomplete="off" aria-label="${title}" value="${val}"><p class="err" id="derr" role="alert"></p><button class="go">Save</button><button type="button" class="ghost" data-act="close">Cancel</button></form>`; $("#dlg").showModal(); $("#v").select(); }
+
+/* ---------- milestones: every tenth of the goal ---------- */
+function tally(k){ let o="",t=0; const line=(a,b,c,d)=>`<line class="stroke" pathLength="1" x1="${a}" y1="${b}" x2="${c}" y2="${d}" style="animation-delay:${(.15+1.15*t++/k).toFixed(2)}s"/>`;
+  const x0=k<5?10:-6, w=(k<5?(k-1)*28+30:k===5?132:k===10?282:170+(k-6)*28+10)-x0; for(let i=0;i<k;i++){ const g=Math.floor(i/5)*150, j=i%5; o+=j<4?line(g+20+j*28,20,g+20+j*28,110):line(g+2,96,g+122,34); }
+  return `<svg viewBox="${x0} 0 ${w} 130" fill="none" stroke="#e8a13a" stroke-width="12" stroke-linecap="round" aria-hidden="true">${o}</svg>`; }
+function milestone(before,after,goal,y,then){
+  const at=v=>goal>=100?Math.min(10,Math.floor(v*10/goal)):v>=goal?10:0, k=at(after); if(k<=at(before)) return false;
+  const mark=goal*k/10, n=Number.isInteger(mark)?mark:after, full=k===10, el=$("#party");
+  el.className=full?"done":""; el.innerHTML=`${tally(k)}<span class="num" id="pn">${fmt(n)}</span><h2>${full?"Goal reached":esc(low())}</h2><p>${full?`${fmt(goal)} ${esc(low())} in ${y}`:`${k*10}% of your ${y} goal`}</p><button class="go" data-act="partyclose">${full?"Done":"Keep going"}</button><button class="ghost" data-act="partyshare">Share as an image</button>`;
+  el.onclose=()=>{ if(el.open) return; el.innerHTML=""; then(); }; el.showModal();
+  if(!matchMedia("(prefers-reduced-motion: reduce)").matches){ const from=Math.min(before,n), t0=performance.now(), step=t=>{ const p=$("#pn"); if(!p) return; const q=Math.min(1,(t-t0)/1400); p.textContent=fmt(Math.round(from+(n-from)*(1-(1-q)**3))); if(q<1) requestAnimationFrame(step); }; $("#pn").textContent=fmt(from); requestAnimationFrame(step); }
+  return true;
+}
+
+/* ---------- shareable image: drawn on this phone, never uploaded. Notes are left out. ---------- */
+let shot=null;                                  /* {kind,y,m,blob,name} */
+function drawShot(kind,y,m){
+  const W=1080,H=1350,c=document.createElement("canvas"); c.width=W; c.height=H; const x=c.getContext("2d"), F=(w,p)=>`${w} ${p}px ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif`;
+  const st=stats(y), q=st.goal/(st.n-st.a), shade=v=>!v?"#1f4d46":v<q/2?"#3f7f72":v<q?"#69ad9b":v<q*2?"#a5d9ca":"#eefaf5", text=(t,X,Y,f,col,al="left",max)=>{ x.font=f; x.fillStyle=col; x.textAlign=al; max?x.fillText(t,X,Y,max):x.fillText(t,X,Y); };
+  const box=(X,Y,w,h,r,col)=>{ x.fillStyle=col; x.beginPath(); x.moveTo(X+r,Y); x.arcTo(X+w,Y,X+w,Y+h,r); x.arcTo(X+w,Y+h,X,Y+h,r); x.arcTo(X,Y+h,X,Y,r); x.arcTo(X,Y,X+w,Y,r); x.fill(); };
+  x.fillStyle="#123c36"; x.fillRect(0,0,W,H);
+  const n0=new Date(y,m+1,0).getDate(), month=[...Array(n0)].map((_,i)=>got(iso(new Date(y,m,i+1)))), big=kind==="year"?st.total:sum(month);
+  text(kind==="year"?String(y):new Date(y,m,1).toLocaleDateString("en-US",{month:"long",year:"numeric"}),80,130,F(600,52),"#e8a13a");
+  text(fmt(big),72,335,F(700,220),"#f3f7f5","left",936); text(low(),80,440,F(600,54),"#f3f7f5","left",920);
+  if(kind==="year"){
+    for(let r=0;r<12;r++){ const Y=500+r*54, n=new Date(y,r+1,0).getDate(); text(new Date(y,r,1).toLocaleDateString("en-US",{month:"short"}),80,Y+32,F(500,28),"#b9cfc8");
+      for(let d=1;d<=n;d++){ const k=iso(new Date(y,r,d)); box(160+(d-1)*27.2,Y,23,42,5,k>today()?"#17463f":shade(got(k))); } }
+  } else {
+    const lead=(new Date(y,m,1).getDay()+6)%7, rows=Math.ceil((lead+n0)/7), s=rows>5?104:122, gap=(920-7*s)/6, gy=rows>5?8:10;
+    "MTWTFSS".split("").forEach((d,i)=>text(d,80+i*(s+gap)+s/2,510,F(600,28),"#b9cfc8","center"));
+    month.forEach((v,i)=>{ const p=lead+i, X=80+(p%7)*(s+gap), Y=530+Math.floor(p/7)*(s+gy), future=iso(new Date(y,m,i+1))>today(); box(X,Y,s,s,18,future?"#17463f":shade(v)); if(v) text(fmt(v),X+s/2,Y+s/2+15,F(700,42),v<q/2?"#f3f7f5":"#123c36","center",s-12); });
+  }
+  const f=Math.min(1,st.total/st.goal); box(80,1222,920,26,13,"#1f4d46"); if(f>0) box(80,1222,Math.max(26,920*f),26,13,"#e8a13a");
+  text(kind==="year"?`${Math.floor(st.total/st.goal*100)}% of ${fmt(st.goal)}`:`${fmt(st.total)} of ${fmt(st.goal)} ${y===yearNow()?"so far this year":"for the year"}`,80,1300,F(500,34),"#d5e4df");
+  return c;
+}
+function openShare(kind,y,m){
+  const c=drawShot(kind,y,m), t=parse(today()), last=y<t.getFullYear()?11:y>t.getFullYear()?0:t.getMonth(), name=`${low().replace(/[^a-z0-9]+/gi,"-")}-${y}${kind==="year"?"":"-"+String(m+1).padStart(2,"0")}.png`;
+  $("#dlg").innerHTML=`<h2>Share as an image</h2><div class="seg"><button data-shot="month" aria-pressed="${kind==="month"}">Month</button><button data-shot="year" aria-pressed="${kind==="year"}">Year</button></div>${kind==="month"?`<div class="months"><button data-m="-1" aria-label="Previous month" ${m<=0?"disabled":""}>‹</button><span>${new Date(y,m,1).toLocaleDateString("en-US",{month:"long"})}</span><button data-m="1" aria-label="Next month" ${m>=last?"disabled":""}>›</button></div>`:`<div style="height:12px"></div>`}<img id="shot" alt="Preview of the image" src="${c.toDataURL("image/png")}"><button class="go" data-act="sendshot">Share</button><button class="ghost" data-act="close">Cancel</button>`;
+  shot={kind,y,m,name,blob:null}; const mine=shot; c.toBlob(b=>mine.blob=b,"image/png"); if(!$("#dlg").open) $("#dlg").showModal();
+}
+async function sendShot(){
+  if(!shot||!shot.blob) return; const f=new File([shot.blob],shot.name,{type:"image/png"});
+  try{ if(navigator.canShare&&navigator.canShare({files:[f]})) await navigator.share({files:[f]}); else { const a=document.createElement("a"); a.href=URL.createObjectURL(f); a.download=f.name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),5000); } $("#dlg").close(); }
+  catch(e){ if(e.name!=="AbortError"){ $("#dlg").close(); toast("The image could not be shared. Try again."); } }
+}
+const shareNow=kind=>{ const y=tab==="progress"&&year||yearNow(), t=parse(today()); openShare(kind,y,y===t.getFullYear()?t.getMonth():y<t.getFullYear()?11:0); };
+
+/* ---------- backup ---------- */
+const q=t=>/[",]/.test(t)?'"'+t.replace(/"/g,'""')+'"':t;
+const toCSV=()=>["exercise,date,count,best_set,note_or_start",...root.list.flatMap(x=>[...Object.entries(x.goals).map(([y,g])=>[q(x.name),y+" goal",g.n,"",g.start].join(",")),...[...new Set([...Object.keys(x.days),...x.best.map(b=>b.date),...Object.keys(x.notes)])].sort().map(d=>[q(x.name),d,x.days[d]||0,(x.best.find(b=>b.date===d)||{}).n||"",q(x.notes[d]||"")].join(","))])].join("\r\n");
+async function backup(){
+  const name=`exercise-backup-${today()}.csv`, f=new File([toCSV()],name,{type:"text/csv"});
+  try{ if(navigator.canShare&&navigator.canShare({files:[f]})) await navigator.share({files:[f]});
+    else { const a=document.createElement("a"); a.href=URL.createObjectURL(f); a.download=name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),5000); }
+  }catch(e){ if(e.name!=="AbortError") toast("The backup could not be saved. Try again."); }
+}
+function csvRow(l){ const o=[]; let c="",q=false; for(let i=0;i<l.length;i++){ const x=l[i]; if(q){ if(x==='"'){ if(l[i+1]==='"'){ c+=x; i++; } else q=false; } else c+=x; } else if(x==='"') q=true; else if(x===","){ o.push(c.trim()); c=""; } else c+=x; } o.push(c.trim()); return o; }
+/* Days in the file replace the same days in the app. Other days are left alone. Exercises are matched by name. */
+async function restore(file){
+  try{ const rows=(await file.text()).replace(/^\uFEFF/,"").trim().split(/\r?\n/).map(csvRow), old=rows[0][0]==="date"&&rows[0][1]==="pull_ups"; if(!old&&!(rows[0][0]==="exercise"&&rows[0][2]==="count")) throw 0;
+    const fix=d=>{ const u=/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(d); if(u) d=`${u[3]}-${u[1].padStart(2,"0")}-${u[2].padStart(2,"0")}`; if(!/^\d{4}-\d\d-\d\d$/.test(d)) throw 0; return d; };
+    const R=rows.slice(1).map(x=>{ let [name,d,n,b,t]=old?["Pull-ups",...x]:x; if(!name||!/^\d+$/.test(n)) throw 0; const y=/^(\d{4}) goal$/.exec(d); if(y){ if(!+n) throw 0; return {name,y:y[1],n:+n,start:fix(old?b:t)}; } if(b&&!/^\d+$/.test(b)) throw 0; return {name,d:fix(d),n:+n,b:b?+b:0,t:t||""}; });
+    const undo=change(()=>{ let empty=needsGoal()||(root.list.length===1&&!Object.keys(db.days).length&&!Object.keys(db.goals).length), id=0;
+      for(const x of R){ let e=root.list.find(k=>k.name.toLowerCase()===x.name.toLowerCase()); if(!e){ if(empty){ e=root.list[0]; e.name=x.name; } else { e=clean({id:"r"+Date.now()+(id++),name:x.name}); root.list.push(e); } } empty=false;
+        if(x.y){ e.goals[x.y]={n:x.n,start:x.start}; continue; }
+        if(x.n) e.days[x.d]=x.n; else delete e.days[x.d]; if(x.t) e.notes[x.d]=x.t; if(x.b){ e.best=e.best.filter(k=>k.date!==x.d); e.best.push({date:x.d,n:x.b}); } } }); toast("Restored",undo);
+  }catch(e){ toast("That file is not a backup from this app."); }
+}
+function sample(){ let s=11; const r=()=>(s=(s*16807)%2147483647)/2147483647, d={}; for(let i=0;i<166;i++){ const k=add("2027-01-01",i), trip=i>88&&i<100; if(!trip&&r()<.72) d[k]=Math.round((i<40?20:34)+r()*24)+(r()<.1?25:0); } d["2027-06-15"]=15; const p={}; for(let i=59;i<166;i++) if(r()<.6) p[add("2027-01-01",i)]=Math.round(18+r()*20); return {more:[{id:"p",name:"Push-ups",days:p,goals:{2027:{n:5000,start:"2027-03-01"}}}],days:d,best:[{date:"2027-02-06",n:18},{date:"2027-05-22",n:21}],goals:{2027:{n:10000,start:"2027-01-01"}},notes:{"2027-02-13":"5 sets with 25 lb","2027-04-09":"Back from a trip","2027-05-08":"All chin-ups","2027-06-15":"Bars at the park"}}; }
+function start(){ demo=location.hash==="#sample"; use(demo?unpack(sample()):load()); render(); }
+
+document.addEventListener("click",ev=>{
+  const rd=ev.target.closest("[data-read]"); if(rd){ $("#"+rd.dataset.read).textContent=rd.dataset.txt; return; }
+  const b=ev.target.closest("button"); if(!b){ if(ev.target===$("#dlg")) $("#dlg").close(); return; } const d=b.dataset, on=sel||today();
+  if(d.tab){ tab=d.tab; sel=null; render(); }
+  else if(d.year){ year=+d.year; render(); }
+  else if(d.act==="prev"){ sel=add(on,-1); render(true); }
+  else if(d.act==="next"){ sel=add(on,1); render(true); }
+  else if(d.act==="fix") ask("fix",`Total for ${day(on)}`,got(on));
+  else if(d.act==="goal"){ $("#dlg").innerHTML=`<form data-form="goal"><h2>Goal for ${yearNow()}</h2>${goalFields(false)}<button class="go">Save</button><button type="button" class="ghost" data-act="close">Cancel</button></form>`; $("#dlg").showModal(); goalHint(); }
+  else if(d.ex){ fresh(); const x=root.list.find(x=>x.id===d.ex); if(x){ root.cur=x.id; db=x; } save(); year=null; render(true); const p=document.querySelector(".ex [aria-pressed=true]"); if(p) p.scrollIntoView({block:"nearest",inline:"center"}); }
+  else if(d.act==="share") shareNow("month");
+  else if(d.shot) openShare(d.shot,shot.y,shot.m);
+  else if(d.m) openShare("month",shot.y,shot.m+Number(d.m));
+  else if(d.act==="sendshot") sendShot();
+  else if(d.act==="partyclose") $("#party").close();
+  else if(d.act==="partyshare"){ const p=$("#party"); p.onclose=null; p.close(); p.innerHTML=""; shareNow("year"); }
+  else if(d.act==="other"){ $("#other").hidden=false; b.remove(); $("#q").textContent=`Your goal for ${yearNow()}`; $("#nm").focus(); $("#nm").select(); }
+  else if(d.act==="addex"){ $("#dlg").innerHTML=`<form data-form="newex"><h2>Add exercise</h2><label class="lab" for="nm">Name</label><input id="nm" class="txt" type="text" maxlength="30" autocomplete="off"><label class="lab" for="g">Goal for ${yearNow()}</label>${goalFields(true)}<button class="go">Add</button><button type="button" class="ghost" data-act="close">Cancel</button></form>`; $("#dlg").showModal(); $("#nm").focus(); }
+  else if(d.act==="editex"){ $("#dlg").innerHTML=`<form data-form="editex"><h2>Edit exercise</h2><label class="lab" for="nm">Name</label><input id="nm" class="txt" type="text" maxlength="30" autocomplete="off" value="${esc(db.name)}"><p class="err" id="derr" role="alert"></p><button class="go">Save</button>${root.list.length>1?`<button type="button" class="ghost del" data-act="askdel">Delete exercise</button>`:""}<button type="button" class="ghost" data-act="close">Cancel</button></form>`; $("#dlg").showModal(); }
+  else if(d.act==="askdel"){ const t=sum(Object.values(db.days)); $("#dlg").innerHTML=`<h2>Delete ${esc(db.name)}?</h2><p style="margin-top:8px">This removes its goal, notes and all ${fmt(t)} ${esc(low())} logged.</p><button class="go" data-act="close">Keep it</button><button class="ghost del" data-act="del">Delete exercise</button>`; }
+  else if(d.act==="del"){ const id=db.id, name=db.name; $("#dlg").close(); const undo=change(()=>{ root.list=root.list.filter(x=>x.id!==id); root.cur=root.list[0].id; db=root.list[0]; }); year=null; render(); toast(`${name} deleted`,undo); }
+  else if(d.act==="note"){ $("#dlg").innerHTML=`<form data-form="note"><h2>Note for ${day(on)}</h2><input id="t" type="text" maxlength="200" autocomplete="off" aria-label="Note" style="font:400 18px system-ui,-apple-system,sans-serif;text-align:left;padding:0 12px" value="${esc(db.notes[on]||"")}"><button class="go">Save</button><button type="button" class="ghost" data-act="close">Cancel</button></form>`; $("#dlg").showModal(); $("#t").focus(); }
+  else if(d.act==="best") ask("best","Best set","");
+  else if(d.act==="close") $("#dlg").close();
+  else if(d.act==="backup") backup();
+  else if(d.act==="restore") $("#file").click();
+});
+document.addEventListener("submit",ev=>{
+  ev.preventDefault(); const k=ev.target.dataset.form, on=sel||today();
+  if(k==="add"){ const n=whole($("#n").value); if(!n){ $("#err").textContent="Type a whole number first."; $("#n").focus(); return; }
+    document.activeElement.blur(); fresh(); const y=+on.slice(0,4), mine=y===yearNow(), was=mine?stats(y).total:0, undo=change(()=>{ db.days[on]=got(on)+n; }), tell=()=>toast(`Added ${n}`,undo);
+    if(!mine||!milestone(was,stats(y).total,goalOf(y).n,y,tell)) tell(); return; }
+  if(k==="note"){ const t=$("#t").value.replace(/\s+/g," ").trim(); $("#dlg").close(); const undo=change(()=>{ if(t) db.notes[on]=t; else delete db.notes[on]; }); toast("Saved",undo); return; }
+  /* A usable, unused name from the form, or null after showing why not */
+  const newName=self=>{ const t=$("#nm").value.replace(/\s+/g," ").trim(), v=t&&t[0].toUpperCase()+t.slice(1); if(!v){ $("#derr").textContent="Type a name."; return null; } if(root.list.some(x=>x!==self&&x.name.toLowerCase()===v.toLowerCase())){ $("#derr").textContent=`${v} is already there.`; return null; } return v; };
+  if(k==="editex"){ const v=newName(db); if(!v) return; $("#dlg").close(); const undo=change(()=>{ db.name=v; }); toast("Saved",undo); return; }
+  if(k==="newex"){ const v=newName(null); if(!v) return; const g=goalRead(); if(!g.ok){ $("#derr").textContent=g.n?"Pick a start date this year, up to today.":"Type a goal as a whole number."; return; }
+    $("#dlg").close(); const undo=change(()=>{ const x=clean({id:"x"+Date.now(),name:v,goals:{[g.y]:{n:g.n,start:g.start}}}); root.list.push(x); root.cur=x.id; db=x; }); tab="today"; sel=null; year=null; render(); toast(`${v} added`,undo); return; }
+  if(k==="goal"){ const v=$("#nm")?newName(db):db.name; if(!v) return; const g=goalRead(); if(!g.ok){ $("#derr").textContent=g.n?"Pick a start date this year, up to today.":"Type a whole number."; return; }
+    const first=needsGoal(); if($("#dlg").open) $("#dlg").close(); document.activeElement.blur(); const undo=change(()=>{ db.name=v; db.goals[g.y]={n:g.n,start:g.start}; }); if(!first) toast("Saved",undo); return; }
+  const n=whole($("#v").value); if(n===null||(k==="best"&&!n)){ $("#derr").textContent="Type a whole number."; return; }
+  $("#dlg").close(); const undo=change(()=>{ if(k==="fix"){ if(n) db.days[on]=n; else delete db.days[on]; } else { db.best=db.best.filter(x=>x.date!==on); db.best.push({date:on,n}); } }); toast("Saved",undo);
+});
+document.addEventListener("input",ev=>{ for(const i of ["#derr","#err"]) if($(i)) $(i).textContent=""; if(ev.target.id==="g"||ev.target.id==="gs") goalHint(); });
+document.addEventListener("pointerover",ev=>{ if(ev.pointerType==="mouse"){ const r=ev.target.closest&&ev.target.closest("[data-read]"); if(r) $("#"+r.dataset.read).textContent=r.dataset.txt; } });
+document.addEventListener("change",ev=>{ if(ev.target.id==="file"&&ev.target.files[0]){ restore(ev.target.files[0]); ev.target.value=""; } });
+let shown=today(); document.addEventListener("visibilitychange",()=>{ if(document.hidden||$("#dlg").open||$("#party").open) return; const typing=$("#n")&&$("#n").value||$("#g")&&$("#g").value; if(shown!==today()){ shown=today(); sel=null; } else if(typing) return; fresh(); render(true); });
+addEventListener("hashchange",start);
+if(navigator.storage&&navigator.storage.persist) navigator.storage.persist().catch(()=>{});
+start();
+</script>
+</body>
+</html>
